@@ -1,5 +1,5 @@
 package firstproject;
 
-public class Main {
+public class Armend {
 
 }
